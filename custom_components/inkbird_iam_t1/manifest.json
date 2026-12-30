@@ -1,0 +1,17 @@
+{
+  "domain": "inkbird_iam_t1",
+  "name": "INKBIRD IAM-T1 (passiv)",
+  "bluetooth": [
+    { "connectable": false, "local_name": "INK@IAM-T1" },
+    { "connectable": false, "local_name": "Ink@IAM-T1" }
+  ],
+  "codeowners": ["@CultUr"],
+  "config_flow": true,
+  "dependencies": ["bluetooth_adapters"],
+  "documentation": "https://github.com/CultUr/ha-inkbird-iam-t1",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/CultUr/ha-inkbird-iam-t1/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

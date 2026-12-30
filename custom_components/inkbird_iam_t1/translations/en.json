@@ -1,0 +1,44 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "title": "Set up INKBIRD IAM-T1",
+        "description": "The name determines the entity IDs, for example sensor.wohnen_co2.",
+        "data": {
+          "address": "Device",
+          "name": "Name"
+        }
+      },
+      "bluetooth_confirm": {
+        "title": "Set up INKBIRD IAM-T1",
+        "description": "Set up device {address}? The name determines the entity IDs, for example sensor.wohnen_co2.",
+        "data": {
+          "name": "Name"
+        }
+      }
+    },
+    "abort": {
+      "not_supported": "The device does not send readable IAM-T1 data.",
+      "no_devices_found": "No IAM-T1 received. Close the INKBIRD app, remove the official INKBIRD integration and try again.",
+      "already_configured": "The device is already configured.",
+      "already_in_progress": "Setup is already in progress."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "co2": {
+        "name": "CO₂"
+      },
+      "temperature": {
+        "name": "Temperature"
+      },
+      "humidity": {
+        "name": "Humidity"
+      },
+      "pressure": {
+        "name": "Pressure"
+      }
+    }
+  }
+}
